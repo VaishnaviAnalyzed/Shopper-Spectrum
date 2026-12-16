@@ -58,6 +58,3 @@ To retrain, run all cells in `Shopper_Spectrum.ipynb`. It rewrites the files in 
 
 ## Tech stack
 Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit.
-
-## License
-MIT
